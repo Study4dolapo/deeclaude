@@ -14,14 +14,16 @@
 - **Model channel(s):**
 - **Copy:**
 - **Change:**
-- **Story formula:**
+- **Story formula (conflict pattern, cold open, twist rhythm):**
+- **Dialogue style (line length, subtext, narration between scenes?):**
 - **Editing style (cuts/min, captions, transitions):**
 - **Music & SFX style:**
 
 ## Look & sound
 - **Master visual style string:**
 - **Aspect ratio / resolution / fps:**
-- **Narrator voice (tool + voice ID + settings):**
+- **Dialogue pipeline (A TTS+lip-sync / B native audio / hybrid):**
+- **Caption style (speaker colors?):**
 - **Thumbnail rules:**
 - **Title formulas:**
 - **Brand colors & fonts:**
@@ -30,7 +32,8 @@
 | Role | Tool | Connected / manual | Key limits |
 |---|---|---|---|
 
-## Recurring characters (locked visual blocks + voice IDs)
+## Recurring cast
+<!-- per character: name, role, how they talk, LOCKED visual block, wardrobe, reference sheet file, voice tool + voice ID + settings -->
 
 ## Lessons learned
-<!-- Appended after each STATE 13 review, newest first -->
+<!-- Appended after each STATE 14 review, newest first -->

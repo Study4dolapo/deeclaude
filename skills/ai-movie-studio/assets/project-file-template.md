@@ -7,20 +7,22 @@
 - **Alt titles (A/B):**
 - **Thumbnail concept (locked):**
 - **Target length:**
-- **Beat count / est. runtime:**
+- **Scenes / shots / est. runtime:**
+- **Central confrontation:**
 
-## Characters (locked blocks)
+## Cast (locked visual blocks, wardrobe per scene, voice IDs)
 
 ## Locations (locked blocks)
 
 ## Outline
 
 ## Files
-- script.md
-- beats/beats.csv
+- screenplay.md
+- shots/shots.csv, shots/voice-lines/*.csv, shots/voice-script.md
+- shot-list.csv (with coverage)
 - image-prompts.md / .csv
 - video-prompts.md / .csv
-- audio-plan.md
+- music-sfx-plan.md
 - edit-blueprint.md / edl.csv
 - upload-package.md
 
