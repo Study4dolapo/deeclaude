@@ -97,6 +97,12 @@ def main():
                 continue
             add("action", "", "", line, 3)  # untagged prose = action
 
+    # first speaker of a scene has no earlier listener: use the next different speaker in that scene
+    for i, s in enumerate(shots):
+        if s["kind"] == "dialogue" and not s["listener"]:
+            s["listener"] = next((t["speaker"] for t in shots[i + 1:] if t["scene"] == s["scene"]
+                                  and t["speaker"] and t["speaker"] != s["speaker"]), "")
+
     os.makedirs(os.path.join(a.out, "voice-lines"), exist_ok=True)
     fields = ["shot", "scene", "scene_heading", "kind", "speaker", "listener", "emotion", "text", "seconds", "voice_file"]
     with open(os.path.join(a.out, "shots.csv"), "w", newline="", encoding="utf-8") as f:
